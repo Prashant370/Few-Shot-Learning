@@ -319,6 +319,8 @@ Typical results on TU-Berlin (5-way 5-shot):
 | Matching + SimCLR | SimCLR | ~63% |
 
 *Note: Results may vary based on hyperparameters and random seed*
+### Checkpoints (G.Drive Link)
+https://drive.google.com/file/d/1bw-svn8nlUYhkqXGU5O7O6xw1FLSStld/view?usp=sharing
 
 ## 🛠️ Customization
 
